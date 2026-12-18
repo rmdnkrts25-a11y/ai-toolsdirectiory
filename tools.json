@@ -13,16 +13,16 @@
     "tagline": "OpenAI's flagship multi-modal AI assistant with GPT-6.3 Astra & GPT-6.2 Sol models, ChatGPT Work, Codex agent, and Dots.",
     "bestFor": "General productivity, frontier reasoning, native audio/video, Codex & ChatGPT Work workflows, and background Dots tasks",
     "pros": [
-      "Dec 11 launched GPT-6.3 Astra ($8/$40 API, $0.40 cached <=272K; native audio/video & Persistent Mode) with 3x usage limits for Plus/Pro/Business at no extra cost, alongside GPT-6.2 Sol ($2/$10, $0.10 cached) & Codex CLI 0.177.4",
-      "Dec 14 merged Chat & Work into a unified conversation interface (dynamic reasoning slider & shared ChatGPT + Codex allowance with unlimited Instant text chats) and introduced Skydive for Mac desktop control alongside Dots & Email Your Dot",
-      "Flexible consumer lineup with Free ($0) & Go ($8/mo) on GPT-6 Luna, Plus ($20/mo), Pro ($100/$200/$500/mo, 10x/20x/50x pools), and Business ($20-$25/user/mo)"
+      "Dec 11 launched GPT-6.3 Astra ($8/$40 API, $0.40 cached <=272K; native audio/video & 24h Persistent Mode) with 3x usage limits for Plus/Pro/Business at no extra cost and 25% faster API serving, alongside GPT-6.2 Sol ($2/$10, $0.10 cached)",
+      "Dec 14-17 shipped unified Chat & Work (dynamic reasoning slider & shared ChatGPT + Codex pool), Skydive for Mac, Email Your Dot on Plus (Dec 15), Your Dot on Apple Watch (Dec 17), & Codex CLI 0.178-0.179 (/goal, /persistent, Windows Cloud chats, spend alerts)",
+      "Flexible consumer lineup with Free ($0) & Go ($8/mo) on GPT-6 Luna, Plus ($20/mo), Pro ($100/$200/$500/mo, 10x/20x/50x pools), and Business ($20-$25/user/mo) plus Enterprise Multi-IdP SSO & Admin Webhooks (Dec 15)"
     ],
     "cons": [
-      "GPT-6.3 Astra requests over 272K input tokens (up to 1M) bill double ($16/$60 per 1M; Fast Mode 2x), shared ChatGPT+Codex pools hit faster on heavy agentic runs, and self-serve fine-tuning was sunset mid-Dec 2026",
+      "GPT-6.3 Astra requests over 272K input tokens (up to 1M) bill double ($16/$60 per 1M; $0.80 cached; Fast Mode 2x), shared ChatGPT+Codex pools hit faster on heavy agentic runs, and self-serve fine-tuning API shut down Dec 15, 2026",
       "No annual discount on individual Plus ($20/mo) subscriptions; Go ($8/mo) tier may include ads; legacy GPT-5/o3 API models, legacy Voice & custom GPTs retired Dec 11, 2026"
     ],
-    "features": ["GPT-6.3 Astra & 6.2 Sol", "Unified Chat & Work + Skydive", "Dots & Email Your Dot", "Codex CLI 0.177.4", "API & Agents SDK"],
-    "updatedAt": "2026-12-15"
+    "features": ["GPT-6.3 Astra & 6.2 Sol", "Unified Chat & Work + Skydive", "Dots (Email & Apple Watch)", "Codex CLI 0.179 (/goal)", "API & Agents SDK"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "claude-pro",
@@ -38,16 +38,16 @@
     "tagline": "Anthropic's high-context AI assistant featuring Claude Code, Cowork, Projects, Artifacts, and Fable 5.2 / Opus 5.5 / Sonnet 5.5.",
     "bestFor": "Software engineering, Claude Code terminal workflows, long-document analysis, and nuanced writing",
     "pros": [
-      "Includes Claude Code (Dec 14 v2.1.347: built-in rm delete guard, Auto-Mode prompts, /eval-builder beta & Dec 13 VS Code Smart Lookups), Projects, Artifacts, Cowork, & 1M context on Opus 5.5 ($4/$20), Sonnet 5.5 ($2/$10), Haiku 5.5 ($0.10/$0.50 ≤100K), & Fable 5.2 ($8/$40)",
-      "Annual billing reduces Pro to $17/mo ($200/yr); Max ($100/mo, 5x usage) and Ultra ($200/mo, 10x weekly) scale heavy coding workloads with optional pay-as-you-go Usage Credits",
-      "Dec 9-11 platform drop added Async Tools GA (Messages API & wait tool) + Managed Agents beta, Compliance API project deletions & Purview labels, and Admin API project tags & IP allowlists (beta)"
+      "Includes Claude Code (mid-Dec v2.1.352: /code-review --stack, parameter-level MCP deny/ask rules, multi-repo /diff tabs, pluginRedirects, & Vertex /fast mode), Cowork, & 1M context on Opus 5.5 ($4/$20), Sonnet 5.5 ($2/$10), Haiku 5.5 ($0.10/$0.50 <=100K), & Fable 5.2 ($8/$40)",
+      "Annual billing reduces Pro to $17/mo ($200/yr); Max ($100/mo, 5x usage + $100/mo API credits) and Ultra ($200/mo, 10x weekly + $200/mo API credits) scale heavy coding workloads",
+      "Dec 16-17 platform drop launched Rust SDK public beta (cargo add anthropic), OpenTelemetry export GA, Sign-In with Claude (beta), & Enterprise Frontier Safeguards (EFS) beta alongside Async Tools GA & Managed Agents"
     ],
     "cons": [
-      "Pro enforces 5-hour rolling usage windows shared across Chat, Claude Code, and Cowork; removing the 5-hour cap requires Ultra ($200/mo) on verified accounts",
-      "No built-in raster image generation; Haiku 5.5 API scales to $0.50/$2.50 above 100K tokens and Dec 2026 policy bans cryptanalysis research"
+      "Pro enforces 5-hour rolling usage windows shared across Chat, Claude Code, and Cowork; lifting the 5-hour cap requires Ultra ($200/mo) on verified accounts",
+      "No built-in raster image generation; Haiku 5.5 API scales to $0.50/$2.50 above 100K tokens, Sonnet 4.6 retired from interactive selection, & safety rules trigger dynamic model fallbacks"
     ],
-    "features": ["Claude Code v2.1.347 & Cowork", "VS Code Smart Lookups", "1M Context (5.5/5.2)", "Async Tools & Managed Agents", "Compliance & Admin APIs"],
-    "updatedAt": "2026-12-15"
+    "features": ["Claude Code v2.1.352 & Cowork", "Stacked PR Reviews & MCP Rules", "1M Context (5.5/5.2)", "Rust SDK & OpenTelemetry GA", "Sign-In with Claude & EFS"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "gemini-advanced",
@@ -60,19 +60,19 @@
     "apiAvailable": true,
     "rating": 4.9,
     "website": "https://gemini.google.com",
-    "tagline": "Google's Google AI Pro suite combining Gemini 4 Neon & Carbon models, Deep Research, Workspace AI, and 5TB storage.",
-    "bestFor": "Google Workspace users, Deep Research reports, long-context video/audio analysis, and cloud storage bundles",
+    "tagline": "Google's Google AI Pro suite combining Gemini 4 Neon & Carbon models, Gemini Live 1, Lyria 4, Deep Research, and 5TB storage.",
+    "bestFor": "Google Workspace users, Deep Research reports, long-context video/audio/music AI, and cloud storage bundles",
     "pros": [
       "Bundle includes 5 TB Google One storage, $10/mo Google Cloud/Gemini API credits, YouTube Premium Lite, Deep Research, and mid-Dec Gemini 4 Neon AI Search selector at $19.99/mo ($199.99/yr)",
-      "1M+ token context on Gemini 4 Neon ($3/$15 API, $0.15 cached) & Carbon ($4/$20, $0.20 cached), Omni 1.2 Flash 4K video, Dec 10 gemini-transcribe-1 ($1.25/$7.50 per 1M, 8h audio) & transcribe-live-1, & faster Gemini Notebook",
-      "AI Plus ($4.99/mo, 400GB, Hydrogen at $1.50/$7.50 + Free API tier) & AI Ultra 5x ($99.99/mo, 20TB) / 20x ($199.99/mo, 30TB) scale alongside Dec 8 AI Studio Managed Agents Dashboard, Agent Gateway, & Antigravity MDM controls"
+      "1M+ token context on Gemini 4 Neon ($3/$15 API, $0.15 cached) & Carbon ($4/$20, $0.20 cached), Dec 16 gemini-live-1 GA (Free/Paid WebRTC/WebSocket), Dec 15 Lyria 4 music GA ($0.10/req, 45s-5m 48kHz WAV/MP3 + SynthID), & Decision 2 API",
+      "AI Plus ($4.99/mo, 400GB, Hydrogen at $1.50/$7.50 + Free API tier) & AI Ultra 5x ($99.99/mo, 20TB) / 20x ($199.99/mo, 30TB) scale alongside Omni 1.2 Flash, Transcribe 1 ($1.25/$7.50), Managed Agents Dashboard, & Antigravity MDM"
     ],
     "cons": [
       "Gemini 4 Carbon models, Google Antigravity priority, YouTube Premium Family, and 2,000 Colab GPU units require $99.99-$199.99/mo AI Ultra tiers",
-      "Effective Dec 15, 2026, gemini-4-argon is retired in AI Studio (auto-routes to Carbon at $4/$20) & lyria-realtime-exp shut down; Gemini 4 prompt cache writes will bill 1.25x input starting Jan 12, 2027"
+      "Effective Dec 15, 2026, gemini-4-argon retired in AI Studio (auto-routes to Carbon at $4/$20) & Lyria 4 has no free tier; Gemini 4 prompt cache writes will bill 1.25x input starting Jan 12, 2027"
     ],
-    "features": ["Gemini 4 Neon & Carbon", "Managed Agents Dashboard", "Transcribe 1 & Omni 1.2 Flash", "Antigravity MDM Controls", "5TB Storage & API"],
-    "updatedAt": "2026-12-15"
+    "features": ["Gemini 4 Neon & Carbon", "Gemini Live 1 GA", "Lyria 4 Music & Decision 2", "Transcribe 1 & Omni 1.2 Flash", "5TB Storage & $10 API Credits"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "grok-ai",
@@ -90,14 +90,14 @@
     "pros": [
       "Unified X Subscription bundles Grok + Grok Build (formerly Cursor) usage across Plus ($8/mo or $80/yr), Premium ($30/mo or $300/yr, 4x), Super ($100/mo, 15x), and Ultra ($200/mo, 50x)",
       "Flagship Grok 4.7 API offers 500K context at $2/$6 per 1M tokens ($0.50 cached) alongside Image 2.0 ($0.02+/img), Video 1.5 ($0.02+/sec), and Voice APIs",
-      "Includes real-time X platform context, Grok Build, Grok Bot (Dec 14 v1.11.3 in-chat web app publishing & conversational approvals; Dec 11 macOS Point and Chat), Imagine, and Grok for Builders (free Ultra for eligible OSS/builders)"
+      "Dec 14-17 updates added Grok Bot Apple Watch app, Option/Alt+Space Point & Chat, Pages 2.0 live data pulling, in-chat shopping/checkout cart, & Dec 16 Grok Build Windows Cloud Agents (beta)"
     ],
     "cons": [
       "Standalone SuperGrok plans were phased out for new sign-ups in favor of The X Subscription bundle",
       "API requests reaching 200K+ tokens double token pricing across the entire prompt ($4/$12 per 1M)"
     ],
-    "features": ["Grok 4.7 (500K)", "X Bundle + Grok Build", "Grok Bot 1.11.3 Apps", "Image 2.0 & Video 1.5", "Grok for Builders"],
-    "updatedAt": "2026-12-15"
+    "features": ["Grok 4.7 (500K)", "X Bundle + Grok Build", "Grok Bot Apple Watch & Pages 2.0", "Image 2.0 & Video 1.5", "Grok for Builders"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "deepseek-ai",
@@ -114,15 +114,15 @@
     "bestFor": "Cost-sensitive developers, high-volume reasoning APIs, and free consumer chat with web search",
     "pros": [
       "Free consumer web and mobile chat with built-in web search, deep thinking, and file/PDF parsing",
-      "Dec 14 launched DeepSeek-V4.1-Flash-1214 (same $0.15/$0.60 off-peak on deepseek-flash, Vision & stronger Computer Use) alongside DeepSeek-V4-Pro ($0.66/$1.98 off-peak) with 1M context, 384K output, & low/high/max thinking",
+      "Dec 14 launched DeepSeek-V4.1-Flash-1214 (drop-in on deepseek-flash at $0.15/$0.60 off-peak; 2,500 default concurrency, Parallel Tool Calls, & 83.3 OSWorld V2.1 Computer Use) alongside DeepSeek-V4-Pro ($0.66/$1.98 off-peak) with 1M context & 384K output",
       "Automatic context caching drops cache-hit input to $0.003-$0.022/1M off-peak; OpenAI & Anthropic API compatible with zero surcharge on server-side search/fetch tool calls"
     ],
     "cons": [
       "Peak weekday API hours (01:00-04:00 & 06:00-10:00 UTC) double token rates compared to off-peak windows",
       "Standalone Search & Fetch APIs (/v1/tools/search & /fetch) carry a $0.75 per 1,000 successful requests fee; V4-Pro lacks vision input and V4.1 Pro is still unreleased"
     ],
-    "features": ["V4.1-Flash-1214 & V4-Pro", "1M Context / 384K Out", "Peak/Off-Peak API", "Context Caching", "OpenAI & Anthropic APIs"],
-    "updatedAt": "2026-12-15"
+    "features": ["V4.1-Flash-1214 & V4-Pro", "Parallel Tool Calls & CUA", "1M Context / 384K Out", "Peak/Off-Peak API ($0.003 Hit)", "OpenAI & Anthropic APIs"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "cursor-ide",
@@ -135,19 +135,19 @@
     "apiAvailable": false,
     "rating": 4.8,
     "website": "https://cursor.com",
-    "tagline": "SpaceXSI's AI coding suite (rebranded from Cursor on Nov 30, 2026) with Grok Build Desktop, rewritten Agents Window, TUI, and Grok Origin.",
+    "tagline": "SpaceXSI's AI coding suite (rebranded from Cursor on Nov 30, 2026) with Grok Build Desktop, rewritten Agents Window, TUI, and Windows Cloud Agents.",
     "bestFor": "Full-stack engineers running parallel background agents, multiplayer projects, Bugbot PR reviews, and Grok Build TUI workflows",
     "pros": [
-      "Rewritten Agents Window (3x-10x faster parallel agents), Grok Build Desktop v3.33 (in-chat search, non-Git folders), TUI, local/cloud Computer Use, Origin URLs, & Dec 11-14 Grok Bot v1.11.1-1.11.3 (macOS Point and Chat & in-chat web app publishing)",
-      "Plus starts at $8/mo; Premium ($30/mo) unlocks 4x usage, multiplayer Cloud Agents (team-owned service accounts across Slack/Teams/Linear/GitHub/Jira), Bugbot reviews, & Origin; Super ($100) / Ultra ($200)",
-      "Bundled with The X Subscription (plus free Ultra tier for accepted Grok for Builders applicants launched Dec 4, 2026) sharing weekly usage pools across Grok Build & Grok Chat"
+      "Dec 16 Enterprise drop launched Cloud Agents on Windows (beta), Declarative Environments, Incremental Builds, Team Base Config, HTTP Secrets Protection, Agentic Settings, Project API, & Custom RBAC Roles",
+      "Plus starts at $8/mo; Premium ($30/mo) unlocks 4x usage, multiplayer Cloud Agents (Slack/Teams/Linear/GitHub/Jira), Bugbot reviews, Origin URLs, Desktop v3.33, & TUI; Super ($100) / Ultra ($200)",
+      "Bundled with The X Subscription (plus free Ultra tier for accepted Grok for Builders applicants) sharing weekly usage pools across Grok Build & Grok Chat"
     ],
     "cons": [
-      "Third-party models (Claude, Gemini) require Premium ($30/mo+) and bill separately at API list prices via prepaid credits (+$0.25/1M surcharge on Teams/Enterprise); @Cursor mentions stopped routing Dec 7, 2026 in favor of @Build",
+      "Third-party models (Claude, Gemini) require Premium ($30/mo+) and bill separately at API list prices via prepaid credits (+$0.25/1M surcharge on Teams/Enterprise); @Cursor mentions stopped routing Dec 7 in favor of @Build",
       "Plus ($8/mo) restricts Grok Build to fixed-setting Grok models and excludes Cloud Agents, Automations, Origin, and Bugbot; auth migrated to SpaceXSI accounts"
     ],
-    "features": ["Grok Build Desktop v3.33 & TUI", "Rewritten Agents Window", "Multiplayer Cloud Agents", "Computer Use & Origin", "@Build & Teams ($30+/seat)"],
-    "updatedAt": "2026-12-15"
+    "features": ["Windows Cloud Agents (Beta)", "Declarative Envs & Project API", "HTTP Secrets & Custom RBAC", "Grok Build Desktop v3.33 & TUI", "@Build & Teams ($30+/seat)"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "github-copilot",
@@ -160,18 +160,18 @@
     "apiAvailable": true,
     "rating": 4.7,
     "website": "https://github.com/features/copilot",
-    "tagline": "GitHub's multi-IDE AI coding assistant with Copilot Fusion, 3rd-party agents (Claude Code & Codex), and AI Credits.",
-    "bestFor": "Individual developers and enterprise teams standardized on GitHub, VS Code, or JetBrains IDEs",
+    "tagline": "GitHub's multi-IDE AI coding assistant with Copilot Fusion, Xcode 27.3 GA, 3rd-party agents (Claude Code & Codex), and AI Credits.",
+    "bestFor": "Individual developers and enterprise teams standardized on GitHub, VS Code, Xcode, or JetBrains IDEs",
     "pros": [
       "Copilot Free ($0) and Pro ($10/mo, unlimited completions + 1,500 AI Credits worth $15 + Claude Code/Codex agents); 1 AI Credit = $0.01 USD",
       "Scales cleanly with Pro+ ($39/mo, 7,000 credits), Max ($100/mo, 20,000 credits), Business ($19/seat, 1,900 credits), and Enterprise ($39/seat, 3,900 credits)",
-      "Copilot Fusion offers 30% off through Dec 31, 2026; Dec 10-12 shipped Decision models preview (decisions.ask & copilot -p --decision), programmatic tool calling, GPT Image 2.5 Flare GA, GitHub Desktop 4.0, & separated code review metrics"
+      "Copilot Fusion offers 30% off through Dec 31, 2026; Dec 15-18 shipped Xcode 27.3 native GA, Kimi K3.1 Pro, VS Code secret scanning, Code Review GA, cloud dotfiles customization, MCP apps, & app-version Usage Metrics API"
     ],
     "cons": [
-      "Heavy agentic coding & High/Max Fusion consume monthly AI Credits quickly on $10 Pro; 6 legacy models retired Dec 14, 2026 (incl. Gemini 4 Argon, Grok 4.6, Fable 5, Kimi K3), & Business/Enterprise code reviews bill owning orgs by default starting Dec 30, 2026"
+      "Heavy agentic coding & High/Max Fusion consume monthly AI Credits quickly on $10 Pro; legacy models (Gemini 4 Argon, Grok 4.6, Fable 5, Kimi K3) retired Dec 14-18, 2026, & Business/Enterprise code reviews bill owning orgs by default Dec 30, 2026"
     ],
-    "features": ["Copilot Fusion (30% Off)", "Decision Models Preview", "Programmatic Tool Calling", "1,500+ AI Credits", "Multi-IDE & Desktop 4.0"],
-    "updatedAt": "2026-12-15"
+    "features": ["Copilot Fusion (30% Off)", "Xcode 27.3 GA & Cloud Dotfiles", "Code Review GA & Secret Scan", "1,500+ AI Credits ($0.01/ea)", "Multi-IDE & Desktop 4.0"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "windsurf-ide",
@@ -188,15 +188,15 @@
     "bestFor": "Developers seeking autonomous SWE-2.1 & Devin Cloud workflows, unlimited inline edits, and API-rate overages",
     "pros": [
       "Unlimited Tab autocomplete and inline edits across Free ($0), Pro ($20/mo; legacy $15 grandfathered), Max ($200/mo), and Teams ($80/mo base + $40/seat)",
-      "Pro includes SWE-2.1 (API promo $0.50/$2.50 through Jan 30, 2027 -> $2/$10), up to 150 concurrent sessions on Pro/Max, & mid-Dec v3.17/v3.18 (Devin Outcomes with dollar budgets, read-only Archived Bots, remote SSH/WSL git worktrees, SessionTitle hooks)",
-      "Cognition launched Devin Red Teaming on Dec 7, 2026 (autonomous SWE-2.1 Cyber security swarms backed by $100M in free scans through Jan 2027) alongside Devin Review & Teams SSO"
+      "Dec 15-17 updates added Finished session indicators, Multiple Organization Roles & IdP groups, opt-in MCP Identity Headers (X-Devin-Session-Id), GitLab deployment webhook triggers, Computer tab filmstrip timeline, & native local MCP OAuth re-auth",
+      "Pro includes SWE-2.1 (API promo $0.50/$2.50 through Jan 30, 2027 -> $2/$10), Devin Outcomes with dollar budgets, remote SSH/WSL git worktrees, & Devin Red Teaming ($100M free scans through Jan 2027)"
     ],
     "cons": [
       "SWE-2.1's introductory free preview on Devin Desktop & CLI ended Dec 8, 2026 (now metered against standard plan quotas and token billing)",
       "Unrestricted weekly agent quotas require Max ($200/mo) or Teams ($80/mo base + $40/seat); standalone Devin API is Teams+"
     ],
-    "features": ["Devin Desktop v3.17/3.18", "Devin Outcomes & Budgets", "SWE-2.1 & Red Teaming", "Remote SSH/WSL Worktrees", "Teams ($80 + $40/seat)"],
-    "updatedAt": "2026-12-15"
+    "features": ["Devin Desktop & Outcomes", "GitLab Triggers & MCP Headers", "SWE-2.1 & Red Teaming", "Computer Filmstrip & Worktrees", "Teams ($80 + $40/seat)"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "lovable-dev",
@@ -209,19 +209,19 @@
     "apiAvailable": false,
     "rating": 4.8,
     "website": "https://lovable.dev",
-    "tagline": "Full-stack AI web application builder with unified Lovable Cloud hosting, payment connectors, custom domains, and code export.",
-    "bestFor": "Founders, product managers, and designers shipping full-stack web apps and MVPs from natural language",
+    "tagline": "Full-stack AI web and native mobile app builder with Lovable Cloud hosting, Databricks Unity Catalog integration, custom domains, and code export.",
+    "bestFor": "Founders, product managers, and designers shipping full-stack web & Expo/React Native mobile apps from natural language",
     "pros": [
-      "Unified credit pool covers AI building (GPT-6.3 Astra & Seedream 5.5 support, cloud-browser agent navigation, scheduled emails), Lovable Cloud with hCaptcha/Turnstile bot protection, and Redesigned Security View",
-      "Pro starts at $25/mo ($250/yr, ~$21/mo) for 100 monthly credits, uncapped daily 5-credit grants, custom domains, and code export (50% student/teacher discount on Pro 100 monthly)",
-      "Workspace-shared custom MCP URL connectors, user-specific Looker OAuth, Snowflake key-pair auth, SIEM audit log exports (Enterprise), and Free tier (5 daily credits, max 30/mo) with unlimited collaborators"
+      "Dec 17 launched native iOS & Android mobile app building (Expo + React Native, up to 20 free credits on initial mobile addition through Dec 31) alongside Dec 14-16 Databricks Unity Catalog integration, video/image templates, & live mid-prompt cost tracking",
+      "Pro starts at $25/mo (~$21/mo billed annually) for 100 monthly credits, 1-month rollover, custom domains, and code export ($15/50 top-up credits; 50% student/teacher discount)",
+      "Unified credit pool covers AI building, Lovable Cloud with hCaptcha/Turnstile bot protection, Redesigned Security View, custom MCP URL connectors, & Free tier (5 daily credits, max 30/mo) with unlimited collaborators"
     ],
     "cons": [
       "Complex iterative debugging in Build Mode can burn monthly build credits rapidly; unlinked legacy Test databases were permanently deleted Dec 1, 2026 in favor of unified live backends",
-      "Business tier starts at $50/mo ($500/yr, ~$42/mo) for workspace-only publishing, granular automation credit caps, data training opt-out, and SAML SSO"
+      "Business tier starts at $50/mo (~$42/mo billed annually; $30/50 top-ups) for workspace-only publishing, RBAC, SSO, & data training opt-out"
     ],
-    "features": ["Full-Stack Builder", "Security View & Bot Auth", "Lovable Cloud & MCP", "Code Export", "Custom Domains"],
-    "updatedAt": "2026-12-15"
+    "features": ["Native iOS/Android (Expo)", "Lovable + Databricks", "Live Credit Tracking & Video Templates", "Lovable Cloud & MCP", "Custom Domains & Export"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "bolt-new",
@@ -234,19 +234,19 @@
     "apiAvailable": false,
     "rating": 4.7,
     "website": "https://bolt.new",
-    "tagline": "Browser-native full-stack AI development sandbox with token-based billing, MCP connectors, hosting, and unlimited databases.",
+    "tagline": "Browser-native full-stack AI development sandbox with token-based billing, MCP connectors, hosting, and unlimited private-by-default databases.",
     "bestFor": "Rapid in-browser prototyping, full-stack web deployments, and interactive frontend/backend builds",
     "pros": [
       "Generous Free plan includes 1M tokens/month (300K/day cap), up to 3 collaborators, and unlimited databases",
-      "Pro ($25/mo monthly, save up to 28% yearly) removes daily caps and provides 10M tokens/month with 1-month rollover, 1M web requests, AI image editing, MCP connectors, Link by Stripe billing, and custom domains",
-      "Zero local setup required—runs Node.js, packages, AI image editing, database connectors, GitHub Skills live sync, mobile full-screen preview & project rollback, and granular AI training privacy controls in the browser"
+      "Pro ($25/mo monthly, save up to 28% yearly) removes daily caps and provides 10M tokens/month with 1-month rollover, 1M web requests, AI image editing, MCP connectors, and custom domains",
+      "Mid-Dec updates migrated billing directly into Bolt (Subscriptions & Tokens), renamed Deploy to Publish, made new database tables private by default (Dec 14), & added unified workspace notifications + built-in templates sidebar"
     ],
     "cons": [
-      "Large multi-file context loops consume token allowances quickly during debugging because the file tree syncs on every prompt; Forge research preview concluded Nov 30 (Pro now uses Standard agent)",
+      "Large multi-file context loops consume token allowances quickly during debugging because the file tree syncs on every prompt; newly private database tables require explicit app permissions",
       "Teams plan ($30/member/mo) required for centralized billing, private NPM registries, and design system knowledge"
     ],
-    "features": ["In-Browser IDE", "10M Tokens (Pro)", "Token Rollover", "GitHub Skills Sync", "Teams Design System"],
-    "updatedAt": "2026-12-15"
+    "features": ["In-Browser IDE & Publish", "10M Tokens (Pro) + Rollover", "Private-by-Default Databases", "Unified Notifications & Templates", "Teams ($30/member)"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "perplexity-pro",
@@ -259,19 +259,19 @@
     "apiAvailable": true,
     "rating": 4.8,
     "website": "https://perplexity.ai",
-    "tagline": "Real-time AI answer and Deep Research engine with live citations, Perplexity Computer (Teammates), and Time Machine API.",
-    "bestFor": "Market researchers, journalists, students, and analysts needing verified, cited real-time research and autonomous Computer workflows",
+    "tagline": "Real-time AI answer and Deep Research engine with live citations, Perplexity Computer (Teammates), Perplexity for Engineering, and APIs.",
+    "bestFor": "Market researchers, engineers, journalists, and analysts needing verified, cited research and autonomous Computer workflows",
     "pros": [
-      "Every answer provides clickable citations with Deep Research, Multiagent effort (up to 16 parallel models), and weekly Perplexity Computer meters on Pro",
+      "Dec 16-17 launched Perplexity for Engineering (macOS app & CLI coding agent with mid-task model switching), Multiplayer Teammates, CrowdStrike Falcon sandbox sensor, Guardian 1 Decider, & open-weight Hydra 1 Flash",
       "Flexible pricing across Free ($0), Education Pro ($10/mo), Pro ($20/mo or $200/yr), Max ($200/mo or $2,000/yr), Enterprise Pro ($40/seat), and Enterprise Max ($325/seat)",
-      "Dec 2026 API updates added openai/gpt-6.3-astra (1M ctx, 128K out), native Gemini generateContent endpoint compatibility (api.perplexity.ai/orchestrator), Context API Decider, Monitor API Agent monitors, v0.51 Browser tool, & Search API ($5/1K reqs)"
+      "Dec API updates added openai/gpt-6.3-astra (1M ctx, 128K out), perplexity/deepseek-v4.1-flash-1214 ($0.30/$1.20), native Gemini generateContent Orchestrator endpoint, Search API ($5/1K Standard, $1/1K Fast), & Context/Monitor APIs"
     ],
     "cons": [
-      "Less suited for creative fiction writing or multi-file software repository editing; openai/gpt-5 was removed from Orchestrator and Claude Opus/Sonnet 4.5 sunset Jan 22, 2027",
+      "Less suited for creative fiction writing; pplx-decider-flash-v1.2 sunsets Dec 28, 2026 (migrate to v1.3) and Claude Opus/Sonnet 4.5 sunset Jan 22, 2027",
       "Persistent always-on Computer Teammates (Slack/GitHub/Linear/Gmail), mobile voice mode, and 10,000 monthly Computer credits require Max ($200/mo) or Enterprise tiers"
     ],
-    "features": ["Live Citations", "Perplexity Computer", "Agent & Orchestrator APIs", "Security Teammates (Ent)", "Deep Research & Search API"],
-    "updatedAt": "2026-12-15"
+    "features": ["Perplexity for Engineering", "Multiplayer & Security Teammates", "Live Citations & Deep Research", "Agent & Orchestrator APIs", "Hydra 1 Flash & Search API"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "n8n-cloud",
@@ -284,19 +284,19 @@
     "apiAvailable": true,
     "rating": 4.9,
     "website": "https://n8n.io",
-    "tagline": "Fair-code workflow and AI agent automation platform (stable v3.5.8 / v3.6.4) priced per full execution with MCP triggers and free self-hosting.",
+    "tagline": "Fair-code workflow and AI agent automation platform (v3.5/v3.6 stable & v3.7 beta) priced per full execution with MCP triggers and free self-hosting.",
     "bestFor": "Technical builders, DevOps teams, and agencies building multi-step AI agents and API workflows",
     "pros": [
       "Free self-hosted Community Edition; Cloud Starter is €20/mo annual (€24 monthly) for 2,500 executions, 5 concurrent runs, and 1 shared project",
-      "Charged per complete workflow run regardless of step count, with unlimited users, unlimited workflows, and bundled AI models without API keys",
-      "n8n v3.5.8 stable & v3.6.4 (Dec 8-14) bring Command Bar Assistant tab, auto-refresh agent/execution toggles, GitHub Actions Secret node, QuickJS sandboxed expressions, Custom Model Endpoint & HITL approvals, & MCP Server Trigger"
+      "Charged per complete workflow run regardless of step count (error workflows don't count toward quota), with unlimited users, unlimited workflows, and bundled AI models",
+      "Dec 15-17 v3.6/v3.7 updates shipped Skills API & GitHub catalog, MS Teams AI Agent triggers, global @-mention Assistant context, Review with Assistant menu, Amazon Bedrock self-hosted Assistant support, & expanded MCP get_workflow_sdk_reference"
     ],
     "cons": [
-      "Steeper technical learning curve; v3.x requires Docker for self-hosting (no npm/npx), drops default Code node timeout to 1 min, and removes legacy Function/Cron/Interval nodes (v2.x supported until Dec 1, 2027; v1.x sunsets Jan 31, 2027)",
-      "Cloud Pro (€50/mo annual, €60 monthly) needed for 10,000 executions, 50 concurrent runs, and ~9,600 Assistant credits"
+      "Steeper technical learning curve; v3.x requires Docker for self-hosting (no npm/npx), drops default Code node timeout to 1 min, and removes legacy Function/Cron/Interval nodes (v2.x supported until late 2027; v1.x sunsets Jan 31, 2027)",
+      "Cloud Pro (€50/mo annual, €60 monthly) needed for 10,000 executions, 50 concurrent runs, and ~9,600 Assistant credits; Business starts at €667/mo annual"
     ],
-    "features": ["v3.5.8 Stable / v3.6.4", "Per-Execution Billing", "MCP Server Trigger", "QuickJS & HITL Agents", "Unlimited Users"],
-    "updatedAt": "2026-12-15"
+    "features": ["v3.6 / v3.7 Beta", "Skills API & Review w/ Assistant", "MCP Server & MS Teams AI", "Per-Execution Billing", "Unlimited Users"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "make-automation",
@@ -309,19 +309,19 @@
     "apiAvailable": true,
     "rating": 4.7,
     "website": "https://make.com",
-    "tagline": "Visual drag-and-drop automation canvas with credit-based pricing, Make MCP Client, Claude Plugin, and 3,500+ apps.",
+    "tagline": "Visual drag-and-drop automation canvas with credit-based pricing, Make Knowledge, Make MCP Server, Maia, and 3,500+ apps.",
     "bestFor": "No-code operators, marketers, and SMBs automating CRM, content, and AI/MCP pipelines visually",
     "pros": [
       "Free plan includes 1,000 credits/mo; Core starts at $12/mo annual ($16/mo monthly) for 10,000 credits/mo and 1-minute scheduling",
       "Pro ($21/mo annual / $28 monthly) adds priority execution and full-text log search; Teams starts at $38/mo annual ($51 monthly)",
-      "Routers & filters do not consume credits; Dec 2026 added Gemini 4 Neon support, MCP Toolbox IP whitelisting, Make Plugin for Claude, Make Code JS/Python, & Dec 11 Shopify client creds + Fireberry Query v3"
+      "Dec 15 launched Make Knowledge (Open Beta) shared content hub for humans, AI agents, & workflows alongside Make MCP Server across paid plans, Gemini 4 Neon support, MCP Toolbox IP whitelisting, & Make Code JS/Python"
     ],
     "cons": [
       "Unused monthly credits expire at billing cycle end, polling triggers consume credits on every check, and Make AI Web Search (now on gpt-6-luna) began billing inputs, outputs, and searches separately on Dec 10, 2026",
       "No self-hosted open-source deployment option"
     ],
-    "features": ["Visual Canvas", "Make MCP & IP Whitelisting", "Make Code JS/Python", "10K+ Credits", "Free Tier"],
-    "updatedAt": "2026-12-15"
+    "features": ["Make Knowledge (Beta)", "Make MCP & IP Whitelisting", "Make Code JS/Python", "10K+ Credits", "Free Tier"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "zapier-automation",
@@ -337,16 +337,16 @@
     "tagline": "The largest no-code automation ecosystem with 10,000+ app connectors, Zapier MCP, Next Gen Zaps, AI Agents, and Tables.",
     "bestFor": "Non-technical teams needing instant connectors across niche enterprise and SMB SaaS tools and MCP agents",
     "pros": [
-      "Massive ecosystem of 10,000+ integrations plus Zapier MCP (successful tool calls remain free at 0 tasks until Jan 5, 2027 12pm ET, then 1 task/call; 250 calls/day Free cap)",
+      "Massive ecosystem of 10,000+ integrations plus Zapier MCP (successful tool calls remain free at 0 tasks until Jan 5, 2027 12pm ET, then 1 task/call; failed calls 0 tasks; 250 calls/day Free cap)",
       "Professional starts at $19.99/mo billed annually ($29.99/mo monthly) for multi-step Zaps, webhooks, AI fields, and Zapier Copilot",
-      "Filters, Paths, Formatters, Loops, Triggers, & failed MCP calls don't count toward tasks; Dec 2026 shipped Tables bulk actions (1,000 records/run), 12-mo Usage CSV export, & Developer Platform v19.4.0 CLI"
+      "Filters, Paths, Formatters, Loops, Triggers, & failed MCP calls don't count toward tasks; Dec 2026 shipped Tables bulk actions (1,000 records/run), 12-mo Usage CSV export, Developer Platform v19.4 CLI, & expanded Dec 15 MCP workflow guides"
     ],
     "cons": [
-      "Task-based pricing scales up steeply (Next Gen Zaps moved to standard task billing Dec 1, 2026; Team starts at $69/mo annual / $103.50 monthly)",
-      "Legacy Zapier Chatbots sunset announced Dec 8, 2026 (shutting down March 15, 2027 in favor of AI by Zapier; data deleted April 15, 2027)"
+      "Task-based pricing scales up steeply (Next Gen Zaps & SDK moved to standard task billing Dec 1, 2026; Team starts at $69/mo annual / $103.50 monthly)",
+      "Dec 15 announced Zapier Lead Router shutdown (stops routing Jan 15, 2027; deleted Feb 15, 2027) alongside Zapier Chatbots sunset (March 15, 2027; deleted April 15, 2027)"
     ],
     "features": ["10,000+ Integrations", "Zapier MCP & SDK v19.4", "Next Gen Zaps", "Tables Bulk & CSV Export", "Multi-Step Zaps"],
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "elevenlabs-ai",
@@ -359,19 +359,19 @@
     "apiAvailable": true,
     "rating": 4.9,
     "website": "https://elevenlabs.io",
-    "tagline": "Studio-grade AI voice platform powered by Eleven v4 & v4 Turbo, ElevenAI desktop app, Audio Effects, dubbing, and ElevenAgents.",
+    "tagline": "Studio-grade AI voice platform powered by Eleven v4 & v4 Turbo, Voice Design v4, Voice Changer v2, ElevenAI desktop app, and ElevenAgents.",
     "bestFor": "Content creators, audiobook publishers, game studios, and low-latency conversational voice AI apps",
     "pros": [
-      "Eleven v4 ($0.08/1K chars) & v4 Turbo ($0.04/1K chars, ~100ms, 100K chars/req) power TTS, ElevenAgents ($0.08/min + LLM) with Conversation Debugger, live WebSocket update_keyterms, SFX v3, & Dec 8 Audio Effects",
-      "Dec 7-9 launched ElevenAI desktop app (Apple Silicon macOS) for 90+ language Scribe v3 / v3 Live dictation & local MCP, 6 new typed SDKs (Go/Java/C#/Ruby/PHP/Rust), & workspace analytics API",
+      "Dec 16 launched Voice Design v4 (text-prompted regional accents/nuances for Eleven v4) alongside Voice Changer v2 GA (48kHz singing/pitch conversion), 35+ new Eleven v4 languages (90+ total), 2-channel stereo STT, & agent voice guardrails",
+      "Eleven v4 ($0.08/1K chars) & v4 Turbo ($0.04/1K chars, ~100ms, 100K chars/req) power TTS, ElevenAgents ($0.08/min + LLM), @Architect in Slack (beta), ElevenAI Mac app, & 8+ typed SDKs",
       "Starter starts at $5/mo annual ($6/mo monthly, 30K credits); Creator ($18.33/mo annual / $22 monthly, 121K credits) unlocks Pro Voice Cloning; Pro ($82.50/mo annual / $99 monthly) adds 600K credits"
     ],
     "cons": [
       "Free tier (10,000 credits/mo) excludes commercial usage rights; music_v1 deprecates Jan 31, 2027 & eleven_text_to_sound_v2 on Mar 1, 2027",
       "Dubbing and complex multi-speaker workflows consume credits faster than standard TTS"
     ],
-    "features": ["Eleven v4 & v4 Turbo", "ElevenAI Desktop + Local MCP", "8+ Official Typed SDKs", "Conversation Debugger & Audio FX", "Voice Cloning & Dubbing"],
-    "updatedAt": "2026-12-15"
+    "features": ["Eleven v4 & Voice Design v4", "Voice Changer v2 & Stereo STT", "ElevenAI Desktop + Local MCP", "Agent Guardrails & @Architect", "8+ Official Typed SDKs"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "runway-ai",
@@ -384,19 +384,19 @@
     "apiAvailable": true,
     "rating": 4.8,
     "website": "https://runwayml.com",
-    "tagline": "AI video & world-model studio featuring Gen-4.5, Aleph 2.0, HappyWan, Kling 4.5, Nano Banana 3, open-weight Praxis-1, and Runway Dev API.",
-    "bestFor": "Filmmakers, creative directors, marketing teams, robotics researchers, and developers building AI video pipelines",
+    "tagline": "AI video & world-model studio featuring Gen-4.5, Aleph 2.0, Kling 4.5, PixVerse V7, Mirelo SFX 2.1, Runway Agent 3D, and Runway Dev API.",
+    "bestFor": "Filmmakers, creative directors, marketing teams, 3D/game artists, and developers building AI video pipelines",
     "pros": [
-      "Standard ($12/mo annual, $15 monthly, 625 credits), Pro ($28/mo annual, $35 monthly, 2,250 credits), & Max ($76/mo annual, $95 monthly, 9,500 credits)",
-      "Max and Team ($55/seat/mo annual, $69 monthly, 2-seat min) add 1-month credit rollover, ProRes/HDR export, Runway MCP, and shared workspaces",
-      "Multi-model hub supports Gen-4.5 ($0.12/sec API), Aleph 2.0, HappyWan / HappyWan Prime (100 credits/5s, 2-45s native audio), mid-Dec Kling 4.5 preview (3-45s + Draft Mode), Nano Banana 3 (alpha PNG/SVG/8K), & Apache 2.0 Praxis-1"
+      "Standard ($12/mo annual, $15 monthly, 625 credits), Pro ($28/mo annual, $35 monthly, 2,250 credits), & Max ($76/mo annual, $95 monthly, 9,500 credits + 1-mo rollover)",
+      "Mid-Dec updates added Enhance Audio (one-click dialogue-preserving SFX), Character Swap in Runway MCP, 3D model generation via Runway Agent, & Team ($55/seat/mo annual, $69 monthly, 2-seat min)",
+      "Multi-model hub supports Gen-4.5 ($0.12/sec API), Aleph 2.0, Kling 4.5 (3-45s native audio, 6.6 cr/s 480p draft / 24.6 cr/s 1080p), PixVerse V7 (3-60s up to 2K), Mirelo SFX 2.1 (600s stereo), HappyWan, & Praxis-1"
     ],
     "cons": [
       "Free tier only includes 125 one-time sign-up credits rather than a recurring monthly allowance, and Standard/Pro credits do not roll over",
-      "Older Unlimited tier was replaced by credit-capped Standard, Pro, and Max plans"
+      "Legacy Unlimited tier is migrating to credit-capped Max (9,500 credits), and ProRes/PNG exports add +5 credits/sec surcharges"
     ],
-    "features": ["Gen-4.5 & Aleph 2.0", "HappyWan & Kling 4.5", "Nano Banana 3 & Praxis-1", "Runway Dev & MCP", "4K & ProRes Export"],
-    "updatedAt": "2026-12-15"
+    "features": ["Gen-4.5, Kling 4.5 & PixVerse V7", "Enhance Audio & Mirelo SFX 2.1", "Runway MCP Character Swap & 3D", "Aleph 2.0 & Praxis-1", "4K & ProRes Export"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "suno-ai",
@@ -409,19 +409,19 @@
     "apiAvailable": false,
     "rating": 4.8,
     "website": "https://suno.com",
-    "tagline": "AI music creation platform featuring v6 / v6-wild models, Suno Studio browser DAW, Suno Bridge for Ableton, and stem separation.",
+    "tagline": "AI music creation platform featuring v6.1 / v6.1-wild models, Spin live mobile shaping, Suno Studio 2.0 DAW, Suno Bridge for Ableton, and stem separation.",
     "bestFor": "Musicians, video creators, podcasters, and indie studios generating original tracks and DAW-ready stems",
     "pros": [
-      "Free grants 50 daily credits (v6-mini); Pro ($8/mo annual / $10 monthly) unlocks v6 & v6-wild models, 2,500 credits, Edit Lyrics, official Android & iOS apps, and commercial rights (~20% standard annual savings)",
-      "Premier ($24/mo annual / $30 monthly) adds 10,000 credits, 60 downloads/mo, Suno Bridge (Mac beta for Ableton Live 12 stem routing), and Suno Studio DAW",
+      "Dec 14 launched v6.1 & v6.1-wild (cleaner late-track fidelity, sharper multi-language vocals, reduced stem bleed, & better MIDI/bracketed-cue adherence) followed Dec 17 by Spin live mobile song-shaping mode (iOS/Android v1.101+)",
+      "Free grants 50 daily credits (v6-mini); Pro ($8/mo annual / $10 monthly, 2,500 credits) & Premier ($24/mo annual / $30 monthly, 10,000 credits) unlock Edit Lyrics, Suno Studio 2.0 DAW, & Suno Bridge (Mac beta for Ableton Live 12)",
       "Platinum ($100/mo annual / $120 monthly) scales to 15,000 song credits, 20,000 visual credits, and 120 monthly song downloads"
     ],
     "cons": [
       "No official self-serve public developer API available; late-2026 seasonal promo ended Nov 30 (back to standard pricing) and Suno is adding human-authorship labels for platform monetization checks",
-      "Monthly track download caps apply (20 on Pro, 60 on Premier, 120 on Platinum)"
+      "Monthly track download caps apply (20 on Pro, 60 on Premier, 120 on Platinum); Suno Bridge requires Premier+"
     ],
-    "features": ["Suno v6 & v6-wild", "Suno Studio DAW + Edit Lyrics", "Suno Bridge & Android App", "Stem Separation", "Commercial Rights"],
-    "updatedAt": "2026-12-15"
+    "features": ["Suno v6.1 & v6.1-wild", "Spin Live Mobile Mode", "Suno Studio 2.0 + Edit Lyrics", "Suno Bridge & Stem Isolation", "Commercial Rights"],
+    "updatedAt": "2026-12-18"
   },
   {
     "id": "midjourney-ai",
@@ -437,15 +437,15 @@
     "tagline": "Premier AI image generation platform powered by V9 (with Thinking Mode & 4K Upscaler), Niji V8, Live Previews, Unlimited Relax, and Stealth mode.",
     "bestFor": "Art directors, concept artists, brand designers, and agencies needing photorealistic and stylized imagery",
     "pros": [
-      "V9 launched Dec 9, 2026 as default (with rank-v9 Rating Party) adding Thinking Mode (--thinking), Live Previews, 4x longer prompts, sharp typography, 4K Upscaler, one-way tiling (--tile x/--tile y), & rebuilt Edit Model",
+      "V9 launched Dec 9, 2026 as default adding Thinking Mode (--thinking), Live Previews on redesigned web UI, 4x longer prompts, sharp paragraph typography, 4K Upscaler (~2.5 Fast mins), & one-way tiling (--tile x/--tile y)",
       "Basic starts at $8/mo annual ($10/mo monthly, 200 Fast GPU mins); Standard ($24/mo annual / $30 monthly) adds 15 Fast GPU hrs, Unlimited Relax on V9 & Niji V8, and SD/HD video",
       "Pro ($48/mo annual / $60 monthly) and Mega ($96/mo annual / $120 monthly) unlock Stealth mode, Unlimited Relax SD video, and 12 concurrent jobs (extra Fast time $4/hr)"
     ],
     "cons": [
-      "No permanent free tier (though lapsed users get 25 free V9 generations) and no official public REST API; V9 Thinking Mode consumes Fast GPU time slightly faster",
-      "Basic plan excludes Relax/Stealth modes, and companies over $1M gross annual revenue must use Pro or Mega"
+      "No permanent free tier (though lapsed users get 25 free V9 generations) and no official public REST API; V9 Thinking Mode & 4K Upscaler consume extra Fast GPU time and --oref / :: multi-prompts are not yet native in V9",
+      "Basic plan excludes Relax/Stealth modes, Edit/Pan/Zoom temporarily fall back to V8.2 Edit Model, and companies over $1M gross annual revenue must use Pro or Mega"
     ],
-    "features": ["Midjourney V9 & Thinking Mode", "Live Previews & 4K Upscaler", "Niji V8 & Edit Model", "Unlimited Relax & SD/HD Video", "Stealth Privacy Mode"],
-    "updatedAt": "2026-12-15"
+    "features": ["Midjourney V9 & Thinking Mode", "Live Previews & 4K Upscaler", "Niji V8 & --tile x/y", "Unlimited Relax & SD/HD Video", "Stealth Privacy Mode"],
+    "updatedAt": "2026-12-18"
   }
 ]
